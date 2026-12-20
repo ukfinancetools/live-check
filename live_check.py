@@ -42,6 +42,48 @@ import live_fetch  # noqa: E402
 
 LIVE = "https://www.ukfinancetools.co.uk"
 UA = "Mozilla/5.0 (X11; Linux x86_64) Chrome/128 ukft-live-check"
+BUILD_META_MAX_AGE_HOURS = 26.0
+
+
+def check_build_meta(base, now=None, max_age_hours=BUILD_META_MAX_AGE_HOURS, check_age=False):
+    """Fetch /build-meta.json and fail if missing or invalid; fail if older than max_age_hours only when check_age=True."""
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    try:
+        st, _h, body = live_fetch.fetch(base + "/build-meta.json", {"User-Agent": UA}, opener=I.make_opener())
+    except live_fetch.LiveFetchError as e:
+        return ["/build-meta.json unreachable: %s" % e], {}
+    if st != 200:
+        return ["/build-meta.json status %s" % st], {"status": st}
+    try:
+        doc = json.loads(body.decode("utf-8", "replace"))
+    except ValueError as e:
+        return ["/build-meta.json invalid JSON: %s" % e], {}
+    if not isinstance(doc, dict):
+        return ["/build-meta.json is not a JSON object"], {}
+    built_raw = str(doc.get("built_utc") or "").strip()
+    commit = str(doc.get("commit") or "").strip()
+    if not built_raw:
+        return ["/build-meta.json missing built_utc"], {"commit": commit}
+    try:
+        built_dt = datetime.datetime.fromisoformat(built_raw.replace("Z", "+00:00"))
+        if built_dt.tzinfo is None:
+            built_dt = built_dt.replace(tzinfo=datetime.timezone.utc)
+    except ValueError as e:
+        return ["/build-meta.json invalid built_utc %r: %s" % (built_raw[:40], e)], {"commit": commit}
+    age_hours = (now - built_dt).total_seconds() / 3600.0
+    # Only the Worker build is rebuilt each day (daily-rebuild.yml); its build-meta carries php_pages_rendered. The
+    # Namecheap copy (a rollback) is written only by main deploys, so its age is not a fault (Phase 4 A2, 2026-12-20).
+    worker_build = "php_pages_rendered" in doc
+    age_on = bool(check_age) and worker_build
+    info = {"built_utc": built_raw, "commit": commit, "age_hours": round(age_hours, 2), "age_checked": age_on,
+            "worker_build": worker_build}
+    if age_on and age_hours < -1.0:  # a clock or stamp fault would otherwise pass forever (audit R1 F5, 2026-12-20)
+        return ["/build-meta.json built_utc is %.1f hours in the future (built_utc=%s, commit=%s)"
+                % (-age_hours, built_raw, commit[:12] or "unknown")], info
+    if age_on and age_hours > max_age_hours:
+        return ["/build-meta.json is stale: %.1f hours old (limit %.0f hours; built_utc=%s, commit=%s)"
+                % (age_hours, max_age_hours, built_raw, commit[:12] or "unknown")], info
+    return [], info
 
 
 def sitemap_urls(base, php_builtin):
@@ -133,6 +175,8 @@ def main(argv=None):
     g.add_argument("--baseline", metavar="FILE", help="write this run's findings as JSON (the unplanted staging run)")
     g.add_argument("--diff-against", metavar="FILE", help="report only findings absent from this baseline")
     ap.add_argument("--php-builtin", action="store_true", help="a local php -S fixture server only")
+    ap.add_argument("--check-build-meta-age", action="store_true",
+                    help="fail if /build-meta.json is older than 26 hours (enable at Cloudflare Phase 3)")
     a = ap.parse_args(argv)
     base = a.base.rstrip("/")
     mode = "php-builtin" if a.php_builtin else ("live" if base.startswith(LIVE) else "base")
@@ -170,6 +214,12 @@ def main(argv=None):
         f3, res3, err3 = calculators(base, a.calculators, [x for x in a.only.split(",") if x])
         result["parts"]["calculators"] = {"findings": f3, "results": res3}
         error = error or err3
+    if a.php_builtin:
+        f_meta = []
+        result["parts"]["build_meta"] = {"skipped": True, "reason": "php-builtin mode has no static build"}
+    else:
+        f_meta, meta_info = check_build_meta(base, now=started, check_age=a.check_build_meta_age)
+        result["parts"]["build_meta"] = {"findings": f_meta, **meta_info}
     edge = live_fetch.first_attempt_verdict()
     f4 = []
     if edge["tripped"]:
@@ -183,7 +233,7 @@ def main(argv=None):
                       "dropped": edge["dropped"],
                       "recovered_on_retry": [{"url": r["url"], "first": r["error"] or r["status"], "ray": r["ray"], "t": r["t"]} for r in edge["recovered"]],
                       "first_attempts": [{k: r[k] for k in ("t", "ms", "status", "ray", "error", "url")} for r in firsts]}
-    findings = floor + f1 + f2 + f3 + f4
+    findings = floor + f1 + f2 + f3 + f4 + f_meta
     ignored = 0
     if a.diff_against:
         try:

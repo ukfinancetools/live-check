@@ -23,6 +23,13 @@
      "source": "First principles on GOV.UK 2026/27 rUK rates. Permanent 65,000: Income Tax 37,700 x 20% + 14,730 x 40% = 13,432; employee NI 37,700 x 8% + 14,730 x 2% = 3,310.60; take-home 48,257.40 plus employer pension 5% = 3,250, total value 51,507. Inside IR35 (Chapter 10, fee-payer pays its costs on top, company running costs set to 0): deemed payment 500 x 200 = 100,000 (adjusted net income at the taper threshold, so the full 12,570 allowance); Income Tax 7,540 + 49,730 x 40% = 27,432; NI 3,016 + 49,730 x 2% = 4,010.60; take-home 68,557.40."
     },
     {
+     "calculator": "landlord-tax-calculator",
+     "path": "/calculators/landlord-tax-calculator.php",
+     "fill": {"rent": "18000", "expenses": "2000", "finance-costs": "8000", "share": "100", "other-income": "35000", "res-ruk": true, "ty-2627": true},
+     "expect": ["£1,746", "£1,600", "£6,232"],
+     "source": "First principles on GOV.UK 2026/27 rates for England (allowance 12,570, 20% to 50,270, 40% above) and the GOV.UK case study 2 inputs (John: rent 18,000, expenses 2,000, interest 8,000, other income 35,000). Profit 16,000, total 51,000, taxable 38,430: 37,700 x 20% = 7,540 plus 730 x 40% = 292, so 7,832. Reduction: lowest of interest 8,000, profit 16,000 and income above the allowance 38,430 is 8,000, at 20% = 1,600 (the case study states 1,600). Tax due 6,232. Tax on 35,000 alone: 22,430 x 20% = 4,486. Tax on the rent 1,746."
+    },
+    {
       "calculator": "vat-calculator",
       "path": "/calculators/vat-calculator.php",
       "fill": {"op-add": true, "rate-20": true, "amount": "100"},

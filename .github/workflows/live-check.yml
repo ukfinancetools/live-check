@@ -35,7 +35,9 @@ jobs:
       - name: Live check
         id: check
         # Exit 1 = a finding, 2 = the check could not run. Both fail the job (the email), after the result is kept.
-        run: python3 live_check.py --base https://www.ukfinancetools.co.uk
+        # --check-build-meta-age (Cloudflare Phase 4 A2, 2026-12-20): the Worker build must be under 26 h old, so a
+        # failed daily rebuild (dated notes, banners, the year in the footer) shows within a day.
+        run: python3 live_check.py --base https://www.ukfinancetools.co.uk --check-build-meta-age
 
       - name: Keep the result
         if: always()
