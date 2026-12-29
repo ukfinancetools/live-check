@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-28T23:16:35Z",
+ "checked_at": "2026-12-29T00:17:03Z",
  "base": "https://www.ukfinancetools.co.uk",
  "mode": "live",
  "expected_urls_from": "007b89ff",
@@ -26,140 +26,140 @@
      "path": "/calculators/ir35-contractor-calculator.php",
      "ok": true,
      "problems": [],
-     "ms": 7939
+     "ms": 7809
     },
     {
      "calculator": "landlord-tax-calculator",
      "path": "/calculators/landlord-tax-calculator.php",
      "ok": true,
      "problems": [],
-     "ms": 926
+     "ms": 915
     },
     {
      "calculator": "vat-calculator",
      "path": "/calculators/vat-calculator.php",
      "ok": true,
      "problems": [],
-     "ms": 942
+     "ms": 910
     },
     {
      "calculator": "dividend-tax-calculator",
      "path": "/calculators/dividend-tax-calculator.php",
      "ok": true,
      "problems": [],
-     "ms": 897
+     "ms": 904
     },
     {
      "calculator": "self-employed-tax-calculator",
      "path": "/calculators/self-employed-tax-calculator.php",
      "ok": true,
      "problems": [],
-     "ms": 930
+     "ms": 904
     },
     {
      "calculator": "shares-cgt-calculator",
      "path": "/calculators/shares-cgt-calculator.php",
      "ok": true,
      "problems": [],
-     "ms": 920
+     "ms": 901
     },
     {
      "calculator": "property-cgt-calculator",
      "path": "/calculators/property-cgt-calculator.php",
      "ok": true,
      "problems": [],
-     "ms": 897
+     "ms": 890
     },
     {
      "calculator": "iht-planner",
      "path": "/calculators/iht-planner.php",
      "ok": true,
      "problems": [],
-     "ms": 905
+     "ms": 888
     },
     {
      "calculator": "pension-lump-sum-tax-calculator",
      "path": "/calculators/pension-lump-sum-tax-calculator.php",
      "ok": true,
      "problems": [],
-     "ms": 904
+     "ms": 899
     },
     {
      "calculator": "salary-dividend-calculator",
      "path": "/calculators/salary-dividend-calculator.php",
      "ok": true,
      "problems": [],
-     "ms": 923
+     "ms": 914
     },
     {
      "calculator": "sole-trader-vs-limited-company-calculator",
      "path": "/calculators/sole-trader-vs-limited-company-calculator.php",
      "ok": true,
      "problems": [],
-     "ms": 900
+     "ms": 909
     },
     {
      "calculator": "take-home-pay-calculator",
      "path": "/calculators/take-home-pay-calculator.php",
      "ok": true,
      "problems": [],
-     "ms": 1042
+     "ms": 1050
     },
     {
      "calculator": "mtd-income-tax-checker",
      "path": "/calculators/mtd-income-tax-checker.php",
      "ok": true,
      "problems": [],
-     "ms": 877
+     "ms": 882
     },
     {
      "calculator": "side-income-tax-calculator",
      "path": "/calculators/side-income-tax-calculator.php",
      "ok": true,
      "problems": [],
-     "ms": 959
+     "ms": 902
     },
     {
      "calculator": "state-pension-topup-calculator",
      "path": "/calculators/state-pension-topup-calculator.php",
      "ok": true,
      "problems": [],
-     "ms": 911
+     "ms": 876
     },
     {
      "calculator": "tapered-annual-allowance-calculator",
      "path": "/calculators/tapered-annual-allowance-calculator.php",
      "ok": true,
      "problems": [],
-     "ms": 950
+     "ms": 878
     },
     {
      "calculator": "capital-gains-tax-scotland-calculator",
      "path": "/calculators/capital-gains-tax-scotland-calculator.php",
      "ok": true,
      "problems": [],
-     "ms": 888
+     "ms": 878
     },
     {
      "calculator": "fire-calculator",
      "path": "/calculators/fire-calculator.php",
      "ok": true,
      "problems": [],
-     "ms": 899
+     "ms": 895
     },
     {
      "calculator": "safe-withdrawal-rate-calculator",
      "path": "/calculators/safe-withdrawal-rate-calculator.php",
      "ok": true,
      "problems": [],
-     "ms": 7732
+     "ms": 7661
     },
     {
      "calculator": "real-cost-of-living",
      "path": "/calculators/real-cost-of-living.php",
      "ok": true,
      "problems": [],
-     "ms": 2084
+     "ms": 2077
     }
    ]
   },
@@ -167,7 +167,7 @@
    "findings": [],
    "built_utc": "2026-12-28T10:12:47Z",
    "commit": "daf0c1b8d4153c1b00c89d7cdb96195f0889118c",
-   "age_hours": 13.06,
+   "age_hours": 14.07,
    "age_checked": true,
    "worker_build": true
   }
@@ -186,1023 +186,1023 @@
   "recovered_on_retry": [],
   "first_attempts": [
    {
-    "t": "2026-12-28T23:16:35.292Z",
-    "ms": 73,
+    "t": "2026-12-29T00:17:03.226Z",
+    "ms": 140,
     "status": 200,
-    "ray": "a7144608ca27d6bd-IAD",
+    "ray": "a7149e9bbfc372dd-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/sitemap.xml"
    },
    {
-    "t": "2026-12-28T23:16:35.374Z",
-    "ms": 109,
+    "t": "2026-12-29T00:17:03.373Z",
+    "ms": 110,
     "status": 200,
-    "ray": "a71446098ca54391-EWR",
+    "ray": "a7149e9c786fefa2-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/robots.txt"
    },
    {
-    "t": "2026-12-28T23:16:35.483Z",
-    "ms": 55,
+    "t": "2026-12-29T00:17:03.483Z",
+    "ms": 129,
     "status": 200,
-    "ray": "a7144609d9a6292b-IAD",
+    "ray": "a7149e9d391dd9cd-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/sitemap.xml"
    },
    {
-    "t": "2026-12-28T23:16:35.539Z",
-    "ms": 56,
+    "t": "2026-12-29T00:17:03.613Z",
+    "ms": 157,
     "status": 200,
-    "ray": "a714460a3afcba47-IAD",
+    "ray": "a7149e9dff16a35a-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/about.php"
    },
    {
-    "t": "2026-12-28T23:16:35.601Z",
-    "ms": 71,
+    "t": "2026-12-29T00:17:03.775Z",
+    "ms": 152,
     "status": 200,
-    "ray": "a714460aa872f42f-IAD",
+    "ray": "a7149e9efc4a570b-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/affiliate-policy.php"
    },
    {
-    "t": "2026-12-28T23:16:35.680Z",
-    "ms": 58,
+    "t": "2026-12-29T00:17:03.932Z",
+    "ms": 155,
     "status": 200,
-    "ray": "a714460b1d7a2978-IAD",
+    "ray": "a7149e9ffac80abe-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/contact.php"
    },
    {
-    "t": "2026-12-28T23:16:35.742Z",
-    "ms": 66,
+    "t": "2026-12-29T00:17:04.092Z",
+    "ms": 156,
     "status": 200,
-    "ray": "a714460b8a555806-IAD",
+    "ray": "a7149ea0fb747dd8-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/disclaimer.php"
    },
    {
-    "t": "2026-12-28T23:16:35.812Z",
-    "ms": 62,
+    "t": "2026-12-29T00:17:04.252Z",
+    "ms": 158,
     "status": 200,
-    "ray": "a714460beb8f311a-IAD",
+    "ray": "a7149ea1eb121565-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/glossary.php"
    },
    {
-    "t": "2026-12-28T23:16:35.881Z",
-    "ms": 58,
+    "t": "2026-12-29T00:17:04.417Z",
+    "ms": 175,
     "status": 200,
-    "ray": "a714460c5d23356c-IAD",
+    "ray": "a7149ea2fe7985bc-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/how-we-check-our-figures.php"
    },
    {
-    "t": "2026-12-28T23:16:35.946Z",
-    "ms": 54,
+    "t": "2026-12-29T00:17:04.597Z",
+    "ms": 156,
     "status": 200,
-    "ray": "a714460ccea9d6a9-IAD",
+    "ray": "a7149ea41af99013-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/"
    },
    {
-    "t": "2026-12-28T23:16:36.008Z",
-    "ms": 83,
+    "t": "2026-12-29T00:17:04.760Z",
+    "ms": 197,
     "status": 200,
-    "ray": "a714460d2b35f9d6-IAD",
+    "ray": "a7149ea53c93c078-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/partners.php"
    },
    {
-    "t": "2026-12-28T23:16:36.096Z",
-    "ms": 47,
+    "t": "2026-12-29T00:17:04.962Z",
+    "ms": 126,
     "status": 200,
-    "ray": "a714460dbc75c974-IAD",
+    "ray": "a7149ea65954277d-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/privacy.php"
    },
    {
-    "t": "2026-12-28T23:16:36.149Z",
-    "ms": 56,
+    "t": "2026-12-29T00:17:05.093Z",
+    "ms": 170,
     "status": 200,
-    "ray": "a714460e0b4916e7-IAD",
+    "ray": "a7149ea73c5aad7d-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/calculators/capital-gains-tax-scotland-calculator.php"
    },
    {
-    "t": "2026-12-28T23:16:36.212Z",
-    "ms": 72,
+    "t": "2026-12-29T00:17:05.270Z",
+    "ms": 140,
     "status": 200,
-    "ray": "a714460e7b4b8250-IAD",
+    "ray": "a7149ea85de992a6-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/calculators/dividend-tax-calculator.php"
    },
    {
-    "t": "2026-12-28T23:16:36.296Z",
-    "ms": 63,
+    "t": "2026-12-29T00:17:05.415Z",
+    "ms": 169,
     "status": 200,
-    "ray": "a714460ef94528b8-IAD",
+    "ray": "a7149ea93cbda39e-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/calculators/fire-calculator.php"
    },
    {
-    "t": "2026-12-28T23:16:36.367Z",
-    "ms": 76,
+    "t": "2026-12-29T00:17:05.595Z",
+    "ms": 157,
     "status": 200,
-    "ray": "a714460f6cc6ef61-IAD",
+    "ray": "a7149eaa5e09759c-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/calculators/iht-planner.php"
    },
    {
-    "t": "2026-12-28T23:16:36.449Z",
-    "ms": 178,
+    "t": "2026-12-29T00:17:05.758Z",
+    "ms": 204,
     "status": 200,
-    "ray": "a71446105ed26422-EWR",
+    "ray": "a7149eab7abff6d8-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/calculators/"
    },
    {
-    "t": "2026-12-28T23:16:36.633Z",
-    "ms": 98,
+    "t": "2026-12-29T00:17:05.967Z",
+    "ms": 136,
     "status": 200,
-    "ray": "a71446111e70875b-IAD",
+    "ray": "a7149eacaf26e809-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/calculators/ir35-contractor-calculator.php"
    },
    {
-    "t": "2026-12-28T23:16:36.737Z",
-    "ms": 58,
+    "t": "2026-12-29T00:17:06.110Z",
+    "ms": 155,
     "status": 200,
-    "ray": "a7144611bd14c9fe-IAD",
+    "ray": "a7149ead8db9764b-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/calculators/landlord-tax-calculator.php"
    },
    {
-    "t": "2026-12-28T23:16:36.802Z",
-    "ms": 125,
+    "t": "2026-12-29T00:17:06.271Z",
+    "ms": 154,
     "status": 200,
-    "ray": "a71446126837ff90-EWR",
+    "ray": "a7149eae9b6b8b85-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/calculators/mtd-income-tax-checker.php"
    },
    {
-    "t": "2026-12-28T23:16:36.934Z",
-    "ms": 61,
+    "t": "2026-12-29T00:17:06.431Z",
+    "ms": 205,
     "status": 200,
-    "ray": "a7144612fb955949-IAD",
+    "ray": "a7149eaf9c9330be-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/calculators/pension-drawdown-backtester.php"
    },
    {
-    "t": "2026-12-28T23:16:37.004Z",
-    "ms": 79,
+    "t": "2026-12-29T00:17:06.644Z",
+    "ms": 151,
     "status": 200,
-    "ray": "a71446137ce9f834-EWR",
+    "ray": "a7149eb0effaa327-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/calculators/pension-lump-sum-tax-calculator.php"
    },
    {
-    "t": "2026-12-28T23:16:37.092Z",
-    "ms": 88,
+    "t": "2026-12-29T00:17:06.802Z",
+    "ms": 178,
     "status": 200,
-    "ray": "a71446140fe24e4d-EWR",
+    "ray": "a7149eb1d98048ee-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/calculators/property-cgt-calculator.php"
    },
    {
-    "t": "2026-12-28T23:16:37.188Z",
-    "ms": 60,
+    "t": "2026-12-29T00:17:06.987Z",
+    "ms": 165,
     "status": 200,
-    "ray": "a714461489d899ad-IAD",
+    "ray": "a7149eb30bb6757f-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/calculators/real-cost-of-living.php"
    },
    {
-    "t": "2026-12-28T23:16:37.257Z",
-    "ms": 61,
+    "t": "2026-12-29T00:17:07.160Z",
+    "ms": 166,
     "status": 200,
-    "ray": "a7144614fc4532c9-IAD",
+    "ray": "a7149eb41eb575ba-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/calculators/safe-withdrawal-rate-calculator.php"
    },
    {
-    "t": "2026-12-28T23:16:37.326Z",
-    "ms": 162,
+    "t": "2026-12-29T00:17:07.333Z",
+    "ms": 159,
     "status": 200,
-    "ray": "a7144615ce754213-EWR",
+    "ray": "a7149eb53e5a642c-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/calculators/salary-dividend-calculator.php"
    },
    {
-    "t": "2026-12-28T23:16:37.497Z",
-    "ms": 73,
+    "t": "2026-12-29T00:17:07.500Z",
+    "ms": 183,
     "status": 200,
-    "ray": "a71446167e67d6a1-IAD",
+    "ray": "a7149eb65f32b1c7-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/calculators/self-employed-tax-calculator.php"
    },
    {
-    "t": "2026-12-28T23:16:37.577Z",
-    "ms": 75,
+    "t": "2026-12-29T00:17:07.690Z",
+    "ms": 215,
     "status": 200,
-    "ray": "a7144616f91c064d-IAD",
+    "ray": "a7149eb789acfb73-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/calculators/shares-cgt-calculator.php"
    },
    {
-    "t": "2026-12-28T23:16:37.661Z",
-    "ms": 62,
+    "t": "2026-12-29T00:17:07.913Z",
+    "ms": 163,
     "status": 200,
-    "ray": "a71446177d316d05-IAD",
+    "ray": "a7149eb8df8d6824-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/calculators/side-income-tax-calculator.php"
    },
    {
-    "t": "2026-12-28T23:16:37.730Z",
-    "ms": 55,
+    "t": "2026-12-29T00:17:08.083Z",
+    "ms": 165,
     "status": 200,
-    "ray": "a7144617eab1fbef-IAD",
+    "ray": "a7149eb9eaad2b03-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/calculators/sole-trader-vs-limited-company-calculator.php"
    },
    {
-    "t": "2026-12-28T23:16:37.792Z",
-    "ms": 57,
+    "t": "2026-12-29T00:17:08.255Z",
+    "ms": 177,
     "status": 200,
-    "ray": "a71446184c50255f-IAD",
+    "ray": "a7149ebafc4090db-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/calculators/state-pension-topup-calculator.php"
    },
    {
-    "t": "2026-12-28T23:16:37.856Z",
-    "ms": 51,
+    "t": "2026-12-29T00:17:08.438Z",
+    "ms": 152,
     "status": 200,
-    "ray": "a7144618bc259172-IAD",
+    "ray": "a7149ebc18c9b8ec-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/calculators/take-home-pay-calculator.php"
    },
    {
-    "t": "2026-12-28T23:16:37.914Z",
-    "ms": 162,
+    "t": "2026-12-29T00:17:08.597Z",
+    "ms": 174,
     "status": 200,
-    "ray": "a71446197a13a412-EWR",
+    "ray": "a7149ebd1d657540-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/calculators/tapered-annual-allowance-calculator.php"
    },
    {
-    "t": "2026-12-28T23:16:38.084Z",
-    "ms": 68,
+    "t": "2026-12-29T00:17:08.778Z",
+    "ms": 163,
     "status": 200,
-    "ray": "a714461a2d3d05fe-IAD",
+    "ray": "a7149ebe3e5ba335-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/calculators/vat-calculator.php"
    },
    {
-    "t": "2026-12-28T23:16:38.160Z",
-    "ms": 94,
+    "t": "2026-12-29T00:17:08.948Z",
+    "ms": 143,
     "status": 200,
-    "ray": "a714461acbb4c3eb-EWR",
+    "ray": "a7149ebf4f951565-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/60-percent-tax-trap.php"
    },
    {
-    "t": "2026-12-28T23:16:38.262Z",
-    "ms": 44,
+    "t": "2026-12-29T00:17:09.099Z",
+    "ms": 151,
     "status": 200,
-    "ray": "a714461b3f68c9bc-IAD",
+    "ray": "a7149ec03c8472dd-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/allowable-expenses.php"
    },
    {
-    "t": "2026-12-28T23:16:38.315Z",
-    "ms": 84,
+    "t": "2026-12-29T00:17:09.257Z",
+    "ms": 135,
     "status": 200,
-    "ray": "a714461bba090f81-EWR",
+    "ray": "a7149ec13dcaefa2-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/bed-and-isa.php"
    },
    {
-    "t": "2026-12-28T23:16:38.404Z",
-    "ms": 155,
+    "t": "2026-12-29T00:17:09.397Z",
+    "ms": 174,
     "status": 200,
-    "ray": "a714461c4e9a8c8f-EWR",
+    "ray": "a7149ec22cafd9cd-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/bed-and-spouse.php"
    },
    {
-    "t": "2026-12-28T23:16:38.564Z",
-    "ms": 157,
+    "t": "2026-12-29T00:17:09.577Z",
+    "ms": 144,
     "status": 200,
-    "ray": "a714461d89fd7cff-EWR",
+    "ray": "a7149ec33d0c570b-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/calculate-your-personal-inflation-rate.php"
    },
    {
-    "t": "2026-12-28T23:16:38.728Z",
-    "ms": 71,
+    "t": "2026-12-29T00:17:09.726Z",
+    "ms": 133,
     "status": 200,
-    "ray": "a714461e2f79b114-IAD",
+    "ray": "a7149ec42f0da35a-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/capital-gains-tax-shares.php"
    },
    {
-    "t": "2026-12-28T23:16:38.806Z",
-    "ms": 127,
+    "t": "2026-12-29T00:17:09.866Z",
+    "ms": 143,
     "status": 200,
-    "ray": "a714461ecc8f8113-EWR",
+    "ray": "a7149ec50b110abe-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/coast-fire.php"
    },
    {
-    "t": "2026-12-28T23:16:38.940Z",
-    "ms": 69,
+    "t": "2026-12-29T00:17:10.015Z",
+    "ms": 153,
     "status": 200,
-    "ray": "a714461f7b22a7d8-IAD",
+    "ray": "a7149ec60fd3570b-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/compound-interest.php"
    },
    {
-    "t": "2026-12-28T23:16:39.018Z",
-    "ms": 69,
+    "t": "2026-12-29T00:17:10.176Z",
+    "ms": 158,
     "status": 200,
-    "ray": "a714461fff1ec17b-IAD",
+    "ray": "a7149ec6fcda1565-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/director-salary-dividend-strategy.php"
    },
    {
-    "t": "2026-12-28T23:16:39.096Z",
-    "ms": 56,
+    "t": "2026-12-29T00:17:10.343Z",
+    "ms": 144,
     "status": 200,
-    "ray": "a71446207d0dda37-IAD",
+    "ray": "a7149ec7fa4c85bc-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/electric-car-through-limited-company.php"
    },
    {
-    "t": "2026-12-28T23:16:39.159Z",
-    "ms": 144,
+    "t": "2026-12-29T00:17:10.494Z",
+    "ms": 170,
     "status": 200,
-    "ray": "a71446212d4f42f1-EWR",
+    "ray": "a7149ec8fe6a9236-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/employed-and-self-employed.php"
    },
    {
-    "t": "2026-12-28T23:16:39.310Z",
-    "ms": 62,
+    "t": "2026-12-29T00:17:10.670Z",
+    "ms": 166,
     "status": 200,
-    "ray": "a7144621cf437427-IAD",
+    "ray": "a7149eca0d61277d-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/employee-share-scheme-tax.php"
    },
    {
-    "t": "2026-12-28T23:16:39.379Z",
-    "ms": 81,
+    "t": "2026-12-29T00:17:10.842Z",
+    "ms": 159,
     "status": 200,
-    "ray": "a71446224d7ce3c6-IAD",
+    "ray": "a7149ecb1ac69013-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/flat-rate-scheme-limited-cost-trader.php"
    },
    {
-    "t": "2026-12-28T23:16:39.469Z",
-    "ms": 63,
+    "t": "2026-12-29T00:17:11.009Z",
+    "ms": 172,
     "status": 200,
-    "ray": "a7144622cf355fa1-IAD",
+    "ray": "a7149ecc293457b2-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/has-my-pay-kept-up-with-inflation.php"
    },
    {
-    "t": "2026-12-28T23:16:39.538Z",
-    "ms": 170,
+    "t": "2026-12-29T00:17:11.187Z",
+    "ms": 172,
     "status": 200,
-    "ray": "a71446237a5f4e4d-EWR",
+    "ray": "a7149ecd6ce4c078-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/how-is-dividend-tax-calculated.php"
    },
    {
-    "t": "2026-12-28T23:16:39.714Z",
-    "ms": 52,
+    "t": "2026-12-29T00:17:11.365Z",
+    "ms": 143,
     "status": 200,
-    "ray": "a71446245e8387c7-IAD",
+    "ray": "a7149ece6d5ead7d-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/how-long-will-my-pension-pot-last.php"
    },
    {
-    "t": "2026-12-28T23:16:39.772Z",
-    "ms": 148,
+    "t": "2026-12-29T00:17:11.514Z",
+    "ms": 154,
     "status": 200,
-    "ray": "a7144625094dd481-EWR",
+    "ray": "a7149ecf5fb7a39e-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/how-to-calculate-cgt-on-property.php"
    },
    {
-    "t": "2026-12-28T23:16:39.928Z",
-    "ms": 170,
+    "t": "2026-12-29T00:17:11.675Z",
+    "ms": 126,
     "status": 200,
-    "ray": "a7144625fd720f51-EWR",
+    "ray": "a7149ed05f3392a6-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/how-to-calculate-cgt-on-shares.php"
    },
    {
-    "t": "2026-12-28T23:16:40.105Z",
-    "ms": 55,
+    "t": "2026-12-29T00:17:11.808Z",
+    "ms": 180,
     "status": 200,
-    "ray": "a7144626ce4188d0-IAD",
+    "ray": "a7149ed14d63584e-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/iht-pension-raid.php"
    },
    {
-    "t": "2026-12-28T23:16:40.165Z",
-    "ms": 63,
+    "t": "2026-12-29T00:17:11.993Z",
+    "ms": 146,
     "status": 200,
-    "ray": "a71446272e680800-IAD",
+    "ray": "a7149ed25c5a8b85-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/iht-seven-year-rule.php"
    },
    {
-    "t": "2026-12-28T23:16:40.236Z",
-    "ms": 175,
+    "t": "2026-12-29T00:17:12.146Z",
+    "ms": 162,
     "status": 200,
-    "ray": "a71446280ced4251-EWR",
+    "ray": "a7149ed34e5b7dd8-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/"
    },
    {
-    "t": "2026-12-28T23:16:40.419Z",
-    "ms": 54,
+    "t": "2026-12-29T00:17:12.317Z",
+    "ms": 180,
     "status": 200,
-    "ray": "a7144628bcffd6fc-IAD",
+    "ray": "a7149ed47a89585c-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/inheritance-tax-taper-relief.php"
    },
    {
-    "t": "2026-12-28T23:16:40.480Z",
-    "ms": 147,
+    "t": "2026-12-29T00:17:12.504Z",
+    "ms": 154,
     "status": 200,
-    "ray": "a71446295f7c62ed-EWR",
+    "ray": "a7149ed58a7db9dc-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/inside-vs-outside-ir35.php"
    },
    {
-    "t": "2026-12-28T23:16:40.634Z",
-    "ms": 58,
+    "t": "2026-12-29T00:17:12.663Z",
+    "ms": 163,
     "status": 200,
-    "ray": "a714462a187e05ab-IAD",
+    "ray": "a7149ed68eb5274e-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/landlord-mortgage-interest-section-24.php"
    },
    {
-    "t": "2026-12-28T23:16:40.698Z",
-    "ms": 56,
+    "t": "2026-12-29T00:17:12.833Z",
+    "ms": 169,
     "status": 200,
-    "ray": "a714462a7f4a3c60-IAD",
+    "ray": "a7149ed789d8759c-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/making-tax-digital-income-tax.php"
    },
    {
-    "t": "2026-12-28T23:16:40.762Z",
-    "ms": 133,
+    "t": "2026-12-29T00:17:13.009Z",
+    "ms": 191,
     "status": 200,
-    "ray": "a714462b2f020f99-EWR",
+    "ray": "a7149ed8cc40f6d8-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/marginal-tax-rates-uk.php"
    },
    {
-    "t": "2026-12-28T23:16:40.903Z",
-    "ms": 66,
+    "t": "2026-12-29T00:17:13.207Z",
+    "ms": 144,
     "status": 200,
-    "ray": "a714462bc8ae861a-IAD",
+    "ray": "a7149ed9eaf0e202-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/mtd-jointly-owned-property.php"
    },
    {
-    "t": "2026-12-28T23:16:40.976Z",
-    "ms": 129,
+    "t": "2026-12-29T00:17:13.358Z",
+    "ms": 165,
     "status": 200,
-    "ray": "a714462c780fe07f-EWR",
+    "ray": "a7149edadd38def0-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/pension-annual-allowance.php"
    },
    {
-    "t": "2026-12-28T23:16:41.114Z",
-    "ms": 55,
+    "t": "2026-12-29T00:17:13.531Z",
+    "ms": 147,
     "status": 200,
-    "ray": "a714462d08fdd6bd-IAD",
+    "ray": "a7149edbe884491d-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/pension-emergency-tax.php"
    },
    {
-    "t": "2026-12-28T23:16:41.175Z",
-    "ms": 79,
+    "t": "2026-12-29T00:17:13.684Z",
+    "ms": 143,
     "status": 200,
-    "ray": "a714462d7d805861-IAD",
+    "ray": "a7149edce8230b15-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/pension-lump-sum-tax.php"
    },
    {
-    "t": "2026-12-28T23:16:41.261Z",
-    "ms": 59,
+    "t": "2026-12-29T00:17:13.833Z",
+    "ms": 166,
     "status": 200,
-    "ray": "a714462df9fd7ed1-IAD",
+    "ray": "a7149eddc95ce809-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/private-residence-relief.php"
    },
    {
-    "t": "2026-12-28T23:16:41.327Z",
-    "ms": 74,
+    "t": "2026-12-29T00:17:14.006Z",
+    "ms": 149,
     "status": 200,
-    "ray": "a714462e69c4eb57-IAD",
+    "ray": "a7149edee938764b-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/property-cgt-reporting.php"
    },
    {
-    "t": "2026-12-28T23:16:41.407Z",
-    "ms": 85,
+    "t": "2026-12-29T00:17:14.160Z",
+    "ms": 163,
     "status": 200,
-    "ray": "a714462f08390fa3-EWR",
+    "ray": "a7149edfd991a36c-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/retiring-before-57.php"
    },
    {
-    "t": "2026-12-28T23:16:41.500Z",
-    "ms": 85,
+    "t": "2026-12-29T00:17:14.330Z",
+    "ms": 159,
     "status": 200,
-    "ray": "a714462f8d0d826c-IAD",
+    "ray": "a7149ee0fba65e46-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/self-assessment-not-filed-yet.php"
    },
    {
-    "t": "2026-12-28T23:16:41.591Z",
-    "ms": 51,
+    "t": "2026-12-29T00:17:14.496Z",
+    "ms": 152,
     "status": 200,
-    "ray": "a71446300d54d46a-IAD",
+    "ray": "a7149ee1f8b4b8ec-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/self-assessment-tax-bill.php"
    },
    {
-    "t": "2026-12-28T23:16:41.649Z",
-    "ms": 61,
+    "t": "2026-12-29T00:17:14.654Z",
+    "ms": 143,
     "status": 200,
-    "ray": "a71446307d51eb48-IAD",
+    "ray": "a7149ee2eeeb1565-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/self-employed-tax-pot-savings-interest.php"
    },
    {
-    "t": "2026-12-28T23:16:41.718Z",
-    "ms": 126,
+    "t": "2026-12-29T00:17:14.803Z",
+    "ms": 178,
     "status": 200,
-    "ray": "a7144630fb4d0f6f-EWR",
+    "ray": "a7149ee3fec74b76-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/shares-bed-and-breakfast-rule.php"
    },
    {
-    "t": "2026-12-28T23:16:41.850Z",
-    "ms": 51,
+    "t": "2026-12-29T00:17:14.986Z",
+    "ms": 154,
     "status": 200,
-    "ray": "a7144631aa99d678-IAD",
+    "ray": "a7149ee50d5669f1-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/sole-trader-vs-ltd.php"
    },
    {
-    "t": "2026-12-28T23:16:41.909Z",
-    "ms": 80,
+    "t": "2026-12-29T00:17:15.147Z",
+    "ms": 145,
     "status": 200,
-    "ray": "a71446320b69f42f-IAD",
+    "ray": "a7149ee60c89649b-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/state-pension-voluntary-ni-contributions.php"
    },
    {
-    "t": "2026-12-28T23:16:41.995Z",
-    "ms": 64,
+    "t": "2026-12-29T00:17:15.299Z",
+    "ms": 149,
     "status": 200,
-    "ray": "a714463298a9ba47-IAD",
+    "ray": "a7149ee6fa45efa2-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/tapered-annual-allowance-charge.php"
    },
    {
-    "t": "2026-12-28T23:16:42.066Z",
-    "ms": 85,
+    "t": "2026-12-29T00:17:15.455Z",
+    "ms": 150,
     "status": 200,
-    "ray": "a71446332d63dd37-EWR",
+    "ray": "a7149ee7fe39a327-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/trading-allowance-side-income.php"
    },
    {
-    "t": "2026-12-28T23:16:42.158Z",
-    "ms": 59,
+    "t": "2026-12-29T00:17:15.611Z",
+    "ms": 158,
     "status": 200,
-    "ray": "a7144633991ed321-IAD",
+    "ray": "a7149ee8f9f030be-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/vat-reclaim-before-registration.php"
    },
    {
-    "t": "2026-12-28T23:16:42.224Z",
-    "ms": 126,
+    "t": "2026-12-29T00:17:15.775Z",
+    "ms": 139,
     "status": 200,
-    "ray": "a7144633ff562978-IAD",
+    "ray": "a7149ee9fcba72dd-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/vat-registration-trap.php"
    },
    {
-    "t": "2026-12-28T23:16:42.355Z",
-    "ms": 178,
+    "t": "2026-12-29T00:17:15.920Z",
+    "ms": 160,
     "status": 200,
-    "ray": "a714463528404391-EWR",
+    "ray": "a7149eeade9448ee-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/why-is-my-cost-of-living-higher-than-inflation.php"
    },
    {
-    "t": "2026-12-28T23:16:42.540Z",
-    "ms": 55,
+    "t": "2026-12-29T00:17:16.085Z",
+    "ms": 193,
     "status": 200,
-    "ray": "a7144635f9128bd6-IAD",
+    "ray": "a7149eebfecfd9cd-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/p60-tax-code-check.php"
    },
    {
-    "t": "2026-12-28T23:16:42.603Z",
-    "ms": 55,
+    "t": "2026-12-29T00:17:16.286Z",
+    "ms": 147,
     "status": 200,
-    "ray": "a71446365c8bc9fe-IAD",
+    "ray": "a7149eed282875ba-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/guides/selling-your-business-capital-gains-tax.php"
    },
    {
-    "t": "2026-12-28T23:16:42.665Z",
-    "ms": 141,
+    "t": "2026-12-29T00:17:16.439Z",
+    "ms": 132,
     "status": 200,
-    "ray": "a71446370c15786b-EWR",
+    "ray": "a7149eee1c9a69e8-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/autumn-budget-2025.php"
    },
    {
-    "t": "2026-12-28T23:16:42.812Z",
-    "ms": 58,
+    "t": "2026-12-29T00:17:16.574Z",
+    "ms": 143,
     "status": 200,
-    "ray": "a7144637af4d5806-IAD",
+    "ray": "a7149eeefab1642c-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/dividend-tax-hike-april-2026.php"
    },
    {
-    "t": "2026-12-28T23:16:42.875Z",
-    "ms": 93,
+    "t": "2026-12-29T00:17:16.722Z",
+    "ms": 196,
     "status": 200,
-    "ray": "a71446383d344400-EWR",
+    "ray": "a7149eefffeeb1c7-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/"
    },
    {
-    "t": "2026-12-28T23:16:42.974Z",
-    "ms": 54,
+    "t": "2026-12-29T00:17:16.923Z",
+    "ms": 151,
     "status": 200,
-    "ray": "a7144638afe416e7-IAD",
+    "ray": "a7149ef12c665f68-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/scottish-budget-2026-27.php"
    },
    {
-    "t": "2026-12-28T23:16:43.033Z",
-    "ms": 59,
+    "t": "2026-12-29T00:17:17.078Z",
+    "ms": 154,
     "status": 200,
-    "ray": "a71446390e855949-IAD",
+    "ray": "a7149ef21fd7ad7d-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/scottish-budget-2027-28.php"
    },
    {
-    "t": "2026-12-28T23:16:43.097Z",
-    "ms": 60,
+    "t": "2026-12-29T00:17:17.236Z",
+    "ms": 127,
     "status": 200,
-    "ray": "a714463978ca28b8-IAD",
+    "ray": "a7149ef31f2a2b03-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-03-28.php"
    },
    {
-    "t": "2026-12-28T23:16:43.162Z",
-    "ms": 46,
+    "t": "2026-12-29T00:17:17.367Z",
+    "ms": 157,
     "status": 200,
-    "ray": "a7144639dfa8744b-IAD",
+    "ray": "a7149ef3ee24a39e-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-04-03.php"
    },
    {
-    "t": "2026-12-28T23:16:43.213Z",
-    "ms": 213,
+    "t": "2026-12-29T00:17:17.529Z",
+    "ms": 149,
     "status": 200,
-    "ray": "a714463aadac6422-EWR",
+    "ray": "a7149ef4ed8c7540-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-04-10.php"
    },
    {
-    "t": "2026-12-28T23:16:43.430Z",
-    "ms": 52,
+    "t": "2026-12-29T00:17:17.682Z",
+    "ms": 151,
     "status": 200,
-    "ray": "a714463b9b570614-IAD",
+    "ray": "a7149ef5dcd190db-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-04-17.php"
    },
    {
-    "t": "2026-12-28T23:16:43.487Z",
-    "ms": 70,
+    "t": "2026-12-29T00:17:17.837Z",
+    "ms": 165,
     "status": 200,
-    "ray": "a714463bf9eaf834-EWR",
+    "ray": "a7149ef6de28a335-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-04-24.php"
    },
    {
-    "t": "2026-12-28T23:16:43.562Z",
-    "ms": 30,
+    "t": "2026-12-29T00:17:18.007Z",
+    "ms": 129,
     "status": 200,
-    "ray": "a714463c5cc2875b-IAD",
+    "ray": "a7149ef7ecb6d801-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-05-01.php"
    },
    {
-    "t": "2026-12-28T23:16:43.597Z",
-    "ms": 160,
+    "t": "2026-12-29T00:17:18.140Z",
+    "ms": 139,
     "status": 200,
-    "ray": "a714463d096bd060-EWR",
+    "ray": "a7149ef8ba757dd8-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-05-08.php"
    },
    {
-    "t": "2026-12-28T23:16:43.762Z",
-    "ms": 52,
+    "t": "2026-12-29T00:17:18.283Z",
+    "ms": 183,
     "status": 200,
-    "ray": "a714463d9ee2255f-IAD",
+    "ray": "a7149ef9bfbefb73-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-05-15.php"
    },
    {
-    "t": "2026-12-28T23:16:43.818Z",
-    "ms": 51,
+    "t": "2026-12-29T00:17:18.470Z",
+    "ms": 130,
     "status": 200,
-    "ray": "a714463df8ccd6a1-IAD",
+    "ray": "a7149efacf1a78f5-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-05-22.php"
    },
    {
-    "t": "2026-12-28T23:16:43.874Z",
-    "ms": 47,
+    "t": "2026-12-29T00:17:18.604Z",
+    "ms": 183,
     "status": 200,
-    "ray": "a714463e4bcd311a-IAD",
+    "ray": "a7149efbcbec3a10-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-05-29.php"
    },
    {
-    "t": "2026-12-28T23:16:43.926Z",
-    "ms": 125,
+    "t": "2026-12-29T00:17:18.791Z",
+    "ms": 138,
     "status": 200,
-    "ray": "a714463ebb7d281b-EWR",
+    "ray": "a7149efccb48759c-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-06-05.php"
    },
    {
-    "t": "2026-12-28T23:16:44.056Z",
-    "ms": 68,
+    "t": "2026-12-29T00:17:18.933Z",
+    "ms": 151,
     "status": 200,
-    "ray": "a714463f6810d6a9-IAD",
+    "ray": "a7149efdbd0cf570-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-06-12.php"
    },
    {
-    "t": "2026-12-28T23:16:44.129Z",
-    "ms": 45,
+    "t": "2026-12-29T00:17:19.089Z",
+    "ms": 182,
     "status": 200,
-    "ray": "a714463feb5dc9bc-IAD",
+    "ray": "a7149efeccb1f6d8-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-06-19.php"
    },
    {
-    "t": "2026-12-28T23:16:44.179Z",
-    "ms": 151,
+    "t": "2026-12-29T00:17:19.275Z",
+    "ms": 165,
     "status": 200,
-    "ray": "a7144640ad49a412-EWR",
+    "ray": "a7149effea32233b-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-06-26.php"
    },
    {
-    "t": "2026-12-28T23:16:44.335Z",
-    "ms": 66,
+    "t": "2026-12-29T00:17:19.443Z",
+    "ms": 140,
     "status": 200,
-    "ray": "a71446413bbdf9d6-IAD",
+    "ray": "a7149f00ea598b85-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-07-03.php"
    },
    {
-    "t": "2026-12-28T23:16:44.405Z",
-    "ms": 35,
+    "t": "2026-12-29T00:17:19.587Z",
+    "ms": 153,
     "status": 200,
-    "ray": "a7144641aba332c9-IAD",
+    "ray": "a7149f01cf01a35a-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-07-10.php"
    },
    {
-    "t": "2026-12-28T23:16:44.446Z",
-    "ms": 66,
+    "t": "2026-12-29T00:17:19.745Z",
+    "ms": 147,
     "status": 200,
-    "ray": "a7144641ee539172-IAD",
+    "ray": "a7149f02cd556824-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-07-17.php"
    },
    {
-    "t": "2026-12-28T23:16:44.517Z",
-    "ms": 137,
+    "t": "2026-12-29T00:17:19.896Z",
+    "ms": 138,
     "status": 200,
-    "ray": "a71446425a56ef61-IAD",
+    "ray": "a7149f03bee5db8c-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-07-24.php"
    },
    {
-    "t": "2026-12-28T23:16:44.660Z",
-    "ms": 155,
+    "t": "2026-12-29T00:17:20.038Z",
+    "ms": 151,
     "status": 200,
-    "ray": "a71446438ede4213-EWR",
+    "ray": "a7149f049f2ba36c-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-07-31.php"
    },
    {
-    "t": "2026-12-28T23:16:44.820Z",
-    "ms": 30,
+    "t": "2026-12-29T00:17:20.193Z",
+    "ms": 174,
     "status": 200,
-    "ray": "a71446443b8705fe-IAD",
+    "ray": "a7149f05a8a7585c-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-08-07.php"
    },
    {
-    "t": "2026-12-28T23:16:44.855Z",
-    "ms": 111,
+    "t": "2026-12-29T00:17:20.371Z",
+    "ms": 121,
     "status": 200,
-    "ray": "a71446448bd6c3eb-EWR",
+    "ray": "a7149f06acfe1565-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-08-14.php"
    },
    {
-    "t": "2026-12-28T23:16:44.971Z",
-    "ms": 55,
+    "t": "2026-12-29T00:17:20.496Z",
+    "ms": 126,
     "status": 200,
-    "ray": "a71446452b7b4b20-IAD",
+    "ray": "a7149f077d791565-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-08-21.php"
    },
    {
-    "t": "2026-12-28T23:16:45.031Z",
-    "ms": 56,
+    "t": "2026-12-29T00:17:20.626Z",
+    "ms": 144,
     "status": 200,
-    "ray": "a71446458a09ac05-IAD",
+    "ray": "a7149f084f34b9dc-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-08-28.php"
    },
    {
-    "t": "2026-12-28T23:16:45.091Z",
-    "ms": 132,
+    "t": "2026-12-29T00:17:20.774Z",
+    "ms": 145,
     "status": 200,
-    "ray": "a71446464f027cff-EWR",
+    "ray": "a7149f092b60e202-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-09-04.php"
    },
    {
-    "t": "2026-12-28T23:16:45.228Z",
-    "ms": 222,
+    "t": "2026-12-29T00:17:20.923Z",
+    "ms": 129,
     "status": 200,
-    "ray": "a7144646e8410f81-EWR",
+    "ray": "a7149f0a18fb570b-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-09-11.php"
    },
    {
-    "t": "2026-12-28T23:16:45.456Z",
-    "ms": 32,
+    "t": "2026-12-29T00:17:21.057Z",
+    "ms": 149,
     "status": 200,
-    "ray": "a71446483eb77e42-IAD",
+    "ray": "a7149f0afa81efa2-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-09-18.php"
    },
    {
-    "t": "2026-12-28T23:16:45.493Z",
-    "ms": 129,
+    "t": "2026-12-29T00:17:21.210Z",
+    "ms": 142,
     "status": 200,
-    "ray": "a7144648be0842f1-EWR",
+    "ray": "a7149f0bea8f85bc-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-09-25.php"
    },
    {
-    "t": "2026-12-28T23:16:45.627Z",
-    "ms": 52,
+    "t": "2026-12-29T00:17:21.356Z",
+    "ms": 162,
     "status": 200,
-    "ray": "a71446494fc6b114-IAD",
+    "ray": "a7149f0cd9aa9013-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-10-02.php"
    },
    {
-    "t": "2026-12-28T23:16:45.683Z",
-    "ms": 65,
+    "t": "2026-12-29T00:17:21.522Z",
+    "ms": 176,
     "status": 200,
-    "ray": "a7144649ad70e3c6-IAD",
+    "ray": "a7149f0dff0230be-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-10-09.php"
    },
    {
-    "t": "2026-12-28T23:16:45.753Z",
-    "ms": 44,
+    "t": "2026-12-29T00:17:21.702Z",
+    "ms": 118,
     "status": 200,
-    "ray": "a714464a0a76c974-IAD",
+    "ray": "a7149f0efdaa277d-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-10-16.php"
    },
    {
-    "t": "2026-12-28T23:16:45.803Z",
-    "ms": 58,
+    "t": "2026-12-29T00:17:21.825Z",
+    "ms": 124,
     "status": 200,
-    "ray": "a714464a5c9fc17b-IAD",
+    "ray": "a7149f0fbb9972dd-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-10-23.php"
    },
    {
-    "t": "2026-12-28T23:16:45.866Z",
-    "ms": 70,
+    "t": "2026-12-29T00:17:21.954Z",
+    "ms": 141,
     "status": 200,
-    "ray": "a714464ad87c4e4d-EWR",
+    "ray": "a7149f108fafe809-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-10-30.php"
    },
    {
-    "t": "2026-12-28T23:16:45.942Z",
-    "ms": 106,
+    "t": "2026-12-29T00:17:22.101Z",
+    "ms": 189,
     "status": 200,
-    "ray": "a714464b5b208c8f-EWR",
+    "ray": "a7149f119c40c078-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-11-06.php"
    },
    {
-    "t": "2026-12-28T23:16:46.053Z",
-    "ms": 70,
+    "t": "2026-12-29T00:17:22.294Z",
+    "ms": 124,
     "status": 200,
-    "ray": "a714464beacdda37-IAD",
+    "ray": "a7149f12ba5e0abe-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-11-13.php"
    },
    {
-    "t": "2026-12-28T23:16:46.128Z",
-    "ms": 73,
+    "t": "2026-12-29T00:17:22.423Z",
+    "ms": 148,
     "status": 200,
-    "ray": "a714464c6a488250-IAD",
+    "ray": "a7149f137de2a327-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-11-20.php"
    },
    {
-    "t": "2026-12-28T23:16:46.207Z",
-    "ms": 64,
+    "t": "2026-12-29T00:17:22.576Z",
+    "ms": 142,
     "status": 200,
-    "ray": "a714464cebcf356c-IAD",
+    "ray": "a7149f147aab48ee-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-11-27.php"
    },
    {
-    "t": "2026-12-28T23:16:46.276Z",
-    "ms": 58,
+    "t": "2026-12-29T00:17:22.723Z",
+    "ms": 125,
     "status": 200,
-    "ray": "a714464d5db8292b-IAD",
+    "ray": "a7149f155a7392a6-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-12-04.php"
    },
    {
-    "t": "2026-12-28T23:16:46.340Z",
-    "ms": 167,
+    "t": "2026-12-29T00:17:22.852Z",
+    "ms": 202,
     "status": 200,
-    "ray": "a714464e0bcdd481-EWR",
+    "ray": "a7149f164c5eb1c7-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-12-11.php"
    },
    {
-    "t": "2026-12-28T23:16:46.512Z",
-    "ms": 98,
+    "t": "2026-12-29T00:17:23.059Z",
+    "ms": 158,
     "status": 200,
-    "ray": "a714464f0db062ed-EWR",
+    "ray": "a7149f179d63d9cd-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/news/weekly-roundup-2026-12-18.php"
    },
    {
-    "t": "2026-12-28T23:16:46.616Z",
-    "ms": 39,
+    "t": "2026-12-29T00:17:23.222Z",
+    "ms": 123,
     "status": 200,
-    "ray": "a714464f7ed887c7-IAD",
+    "ray": "a7149f187b2f757f-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/sandbox/coast-fire-widget-preview.php"
    },
    {
-    "t": "2026-12-28T23:16:46.660Z",
-    "ms": 154,
+    "t": "2026-12-29T00:17:23.350Z",
+    "ms": 204,
     "status": 200,
-    "ray": "a714465029e35c13-EWR",
+    "ray": "a7149f1949bb642c-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/sandbox/results-panel-preview.php"
    },
    {
-    "t": "2026-12-28T23:17:28.006Z",
-    "ms": 120,
+    "t": "2026-12-29T00:18:03.163Z",
+    "ms": 145,
     "status": 200,
-    "ray": "a714475278854391-EWR",
+    "ray": "a714a0123bf3d9cd-SEA",
     "error": null,
     "url": "https://www.ukfinancetools.co.uk/build-meta.json"
    }
   ]
  },
  "urls_checked": 77,
- "duration_s": 52.8
+ "duration_s": 60.1
 }
